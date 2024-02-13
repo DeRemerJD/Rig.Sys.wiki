@@ -9,6 +9,7 @@ Welcome to the Rig.Sys wiki! If you're new and want to familiarize yourself with
 - [Installation](https://github.com/DeRemerJD/Rig.Sys/wiki/Installation)
 - [Getting Started](https://github.com/DeRemerJD/Rig.Sys/wiki/Getting-Started)
 - [Working with proxies](https://github.com/DeRemerJD/Rig.Sys/wiki/Working-with-proxies)
+- [Plugs and sockets](https://github.com/DeRemerJD/Rig.Sys/wiki/Plugs-and-Sockets)
 
 ### Modules
 
