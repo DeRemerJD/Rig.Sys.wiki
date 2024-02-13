@@ -10,6 +10,13 @@ Welcome to the Rig.Sys wiki! If you're new and want to familiarize yourself with
 - [Getting Started](https://github.com/DeRemerJD/Rig.Sys/wiki/Getting-Started)
 - [Working with proxies](https://github.com/DeRemerJD/Rig.Sys/wiki/Working-with-proxies)
 
+### Modules
+
+- [Motion Modules](https://github.com/DeRemerJD/Rig.Sys/wiki/Motion-Modules)
+- [Utility Modules]
+- [Deformer Modules]
+- [Export Modules]
+
 ## For developers
 
 - [Module authoring](https://github.com/DeRemerJD/Rig.Sys/wiki/Module-authoring)
