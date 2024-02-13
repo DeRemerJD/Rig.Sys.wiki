@@ -1,6 +1,6 @@
 ## Installation
 
-See [Installation](installation.md) for more information.
+See [Installation](installation) for more information.
 
 ## Examples
 
