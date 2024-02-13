@@ -1,5 +1,3 @@
-# Getting started
-
 ## Installation
 
 See [Installation](installation.md) for more information.
