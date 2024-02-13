@@ -12,4 +12,6 @@ Welcome to the Rig.Sys wiki! If you're new and want to familiarize yourself with
 
 ## For developers
 
+- [Module authoring](https://github.com/DeRemerJD/Rig.Sys/wiki/Module-authoring)
+
 
