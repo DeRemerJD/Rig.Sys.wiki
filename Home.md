@@ -4,6 +4,8 @@ Welcome to the Rig.Sys wiki! If you're new and want to familiarize yourself with
 
 ## For users
 
+- [Installation](https://github.com/DeRemerJD/Rig.Sys/wiki/Installation)
+
 ## For developers
 
 
