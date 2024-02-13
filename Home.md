@@ -13,9 +13,9 @@ Welcome to the Rig.Sys wiki! If you're new and want to familiarize yourself with
 ### Modules
 
 - [Motion Modules](https://github.com/DeRemerJD/Rig.Sys/wiki/Motion-Modules)
-- [Utility Modules]
-- [Deformer Modules]
-- [Export Modules]
+- [Utility Modules](https://github.com/DeRemerJD/Rig.Sys/wiki/Utility-Modules)
+- [Deformer Modules](https://github.com/DeRemerJD/Rig.Sys/wiki/Deformer-Modules)
+- [Export Modules](https://github.com/DeRemerJD/Rig.Sys/wiki/Export-Modules)
 
 ## For developers
 
