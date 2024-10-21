@@ -4,7 +4,7 @@ See [Installation](installation) for more information.
 
 ## Examples
 
-See the `examples` folder of this repository for examples of how to use Rig.Sys.
+See the [`examples`](https://github.com/DeRemerJD/Rig.Sys/tree/baca8f7441db551616796545f4945a5c89cfb18e/example) folder of this repository for examples of how to use Rig.Sys.
 
 ## Creating your first character
 
